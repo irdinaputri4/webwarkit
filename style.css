@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    color: #222;
+}
+
+.top-header {
+    background-color: #e63946;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.article {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.category {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.title {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.meta {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.date {
+    font-size: 13px;
+    color: #9ca3af;
+    margin-bottom: 20px;
+}
+
+.main-image,
+.content-image {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+.article p {
+    line-height: 1.7;
+    margin-bottom: 16px;
+    text-align: justify;
+}
+
+.article h3 {
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+.footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.extra {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.extra h3 {
+    margin-top: 40px;
+    font-size: 20px;
+}
+
+.extra p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.extra ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.extra li {
+    margin-bottom: 8px;
+}
